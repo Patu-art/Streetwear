@@ -1,0 +1,8 @@
+# STREETFORM
+
+> Independent streetwear brand concept and demonstration storefront.
+
+- Brand line: Wear Your Identity.
+- Positioning: affordable, expressive everyday streetwear.
+- Product catalogue, prices, fabric details, stock, shipping and policies are placeholders until verified by the owner.
+- This demo does not process payments, reserve stock, or accept binding orders.
