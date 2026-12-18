@@ -130,7 +130,6 @@ button {
     height: 25px;
     margin: 0 5px;
     border: 1px solid var(--ink);
-    border-radius: 50%
 }
 .menu-trigger,.mobile-nav {
     display: none
@@ -181,48 +180,12 @@ button {
     color: transparent;
     padding-left: 25vw
 }
-.hero-stamp {
-    position: absolute;
-    right: 8%;
-    top: 17%;
-    width: 142px;
-    height: 142px;
-    border: 1px solid var(--ink);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    transform: rotate(12deg);
-    font: 10px/1.35 var(--mono);
-    text-align: center;
-    letter-spacing: .06em
-}
-.hero-stamp b {
-    position: absolute;
-    font-size: 30px;
-    color: var(--rust);
-    background: var(--paper);
-    padding: 2px
-}
 .hero-bottom {
     padding: 12px 0 28px
 }
 .hero-bottom p {
     font-size: 11px;
     line-height: 1.5
-}
-.round-link {
-    width: 44px;
-    height: 44px;
-    border: 1px solid var(--ink);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-size: 24px;
-    transition: .2s
-}
-.round-link:hover {
-    background: var(--acid);
-    transform: translateY(4px)
 }
 .hero-index {
     text-align: right
@@ -642,11 +605,13 @@ button {
     margin-top: 10px
 }
 .quantity button {
-    border: 1px solid var(--line);
+    border: 0;
     background: transparent;
     width: 22px;
     height: 22px;
-    cursor: pointer
+    cursor: pointer;
+    color: var(--rust);
+    font-size: 16px;
 }
 .quantity span {
     font: 10px var(--mono)
@@ -730,12 +695,7 @@ button {
         margin-left: 8%;
         font-size: 23vw
     }
-    .hero-stamp {
-        right: 3%;
-        width: 110px;
-        height: 110px
-    }
-    .product-grid {
+.product-grid {
         grid-template-columns: repeat(2,minmax(0,1fr));
         row-gap: 30px
     }
@@ -830,24 +790,10 @@ button {
         padding-left: 25vw;
         -webkit-text-stroke: 1px var(--ink)
     }
-    .hero-stamp {
-        width: 83px;
-        height: 83px;
-        right: 1%;
-        top: 6%;
-        font-size: 7px
-    }
-    .hero-stamp b {
-        font-size: 19px
-    }
-    .hero-bottom p {
+.hero-bottom p {
         font-size: 9px
     }
-    .round-link {
-        width: 36px;
-        height: 36px
-    }
-    .section-pad {
+.section-pad {
         padding: 75px 4vw
     }
     .section-heading {
@@ -1293,7 +1239,13 @@ button {
 }
 
 .quantity button {
-    border-radius: 50%;
+    border: 0;
+    background: transparent;
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    color: var(--rust);
+    font-size: 16px;
 }
 
 @media (max-width: 850px) {
