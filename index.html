@@ -1,45 +1,217 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9e6df">
-<meta name="description" content="STREETFORM — everyday streetwear with a point of view. Wear your identity.">
-<meta property="og:title" content="STREETFORM — Wear Your Identity"><meta property="og:description" content="Everyday streetwear. No permission needed."><meta property="og:type" content="website">
-<title>STREETFORM — Wear Your Identity</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9e6df">
+    <meta name="description" content="STREETFORM — everyday streetwear with a point of view. Wear your identity.">
+    <meta property="og:title" content="STREETFORM — Wear Your Identity">
+    <meta property="og:description" content="Everyday streetwear. No permission needed.">
+    <meta property="og:type" content="website">
+    <title>STREETFORM — Wear Your Identity</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="announcement"><span>INDEPENDENT STREETWEAR</span><span>BUILT TO BE YOURS — NOT EVERYONE'S</span><span>EST. 2026</span></div>
-<header class="site-header">
-<a class="wordmark" href="#" aria-label="STREETFORM home">STREET<span>/</span>FORM<span class="wordmark-dot">.</span></a>
-<nav class="desktop-nav" aria-label="Main navigation"><a href="#shop">SHOP THE DROP</a><a href="#manifesto">THE IDEA</a><a href="#details">THE DETAILS</a></nav>
-<button class="cart-trigger" id="cart-open" aria-label="Open shopping bag">BAG <span id="cart-count">00</span> ↗</button>
-<button class="menu-trigger" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">MENU <span>+</span></button>
-</header>
-<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"><a href="#shop">SHOP THE DROP ↗</a><a href="#manifesto">THE IDEA ↗</a><a href="#details">THE DETAILS ↗</a></nav>
-<main id="main">
-<section class="hero">
-<div class="hero-topline"><span>NOT A UNIFORM.</span><span>01 / THE EVERYDAY DROP</span></div>
-<div class="hero-title-wrap"><p class="hero-kicker">FOR THE ONES WHO<br>DON'T NEED A LABEL.</p><h1>MAKE<br><span>YOUR</span><br><em>FORM.</em></h1><div class="hero-stamp"><span>STREETWEAR<br>WITHOUT<br>THE NOISE</span><b>✳</b></div></div>
-<div class="hero-bottom"><p>Clothes are the canvas.<br>You are the statement.</p><a class="round-link" href="#shop" aria-label="Explore the collection">↓</a><p class="hero-index">SF—001<br>DROP 01 / 26</p></div>
-<div class="hero-ticker" aria-hidden="true"><div>NO COPY. NO CROWD. JUST CHARACTER. &nbsp; NO COPY. NO CROWD. JUST CHARACTER. &nbsp; NO COPY. NO CROWD. JUST CHARACTER. &nbsp;</div></div>
-</section>
-<section class="shop-section section-pad" id="shop">
-<div class="section-heading"><div><p class="eyebrow">01 — THE FIRST DROP</p><h2>THE<br><span>LINEUP.</span></h2></div><p class="section-note">A small set of everyday pieces.<br>Room for your own interpretation.</p></div>
-<div class="shop-toolbar"><span id="product-total">04 PIECES / DROP 01</span><div class="shop-controls"><label class="search-box"><span class="sr-only">Search products</span><input id="product-search" type="search" placeholder="FIND YOUR FORM..." autocomplete="off"><span>⌕</span></label><label class="sr-only" for="sort-products">Sort products</label><select id="sort-products"><option value="featured">FEATURED</option><option value="low">PRICE: LOW TO HIGH</option><option value="high">PRICE: HIGH TO LOW</option></select></div></div>
-<div class="product-grid" id="product-grid" aria-live="polite"></div>
-<p class="catalogue-note">PRODUCT NAMES, PRICES AND DESIGNS ARE DEMONSTRATION CONTENT. FINAL INVENTORY TO BE CONFIRMED.</p>
-</section>
-<section class="manifesto" id="manifesto"><div class="manifesto-side"><span>02 — THE IDEA</span><span>NO ONE-SIZE-FITS-ALL ATTITUDE.</span></div><div class="manifesto-content"><p class="eyebrow">A NOTE FROM STREETFORM</p><h2>YOU WERE<br>NEVER MADE<br>TO <span>BLEND IN.</span></h2><div class="manifesto-foot"><span class="asterisk">✳</span><p>We make the base layer.<br>You bring the personality.<br>That's the whole point.</p></div></div><div class="manifesto-vertical">WEAR YOUR IDENTITY / WEAR YOUR IDENTITY / WEAR YOUR IDENTITY /</div></section>
-<section class="details-section section-pad" id="details"><div class="section-heading compact"><div><p class="eyebrow">03 — NO SMALL PRINT ENERGY</p><h2>THE<br><span>DETAILS.</span></h2></div><p class="section-note">Good design is more than a loud front page. Here's what matters before you buy.</p></div>
-<div class="details-grid"><article><span class="detail-number">01</span><h3>THE FIT</h3><p>Check each product's fit and size information before ordering. Final size charts will be added once the actual stock is confirmed.</p></article><article><span class="detail-number">02</span><h3>THE FABRIC</h3><p>No made-up fabric claims. Material, GSM and care instructions will be listed here only after the owner verifies them.</p></article><article><span class="detail-number">03</span><h3>THE DELIVERY</h3><p>Shipping fees, delivery estimates and return terms need to be confirmed before this store accepts real orders.</p></article></div></section>
-<section class="closing-band"><p>YOUR STYLE.<br>YOUR RULES.</p><span>STREET/FORM® — DROP 001</span><span class="closing-mark">SF.</span></section>
-</main>
-<footer class="site-footer"><a class="footer-wordmark" href="#">STREET<span>/</span>FORM<span>.</span></a><div class="footer-links"><a href="#shop">SHOP</a><a href="#manifesto">OUR IDEA</a><a href="mailto:hello@streetform.example">CONTACT</a></div><div class="footer-bottom"><span>© 2026 STREETFORM. ALL RIGHTS RESERVED.</span><span>MADE FOR YOUR OWN FORM.</span><a href="#main">BACK TO TOP ↑</a></div><p class="demo-disclaimer">DEMO STORE — Replace placeholder contact, inventory, shipping and policy details before launch.</p></footer>
-<div class="cart-overlay" id="cart-overlay" hidden></div>
-<aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>THE BAG<span>.</span></h2></div><button id="cart-close" class="icon-button" aria-label="Close shopping bag">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-empty" id="cart-empty"><span>∅</span><p>NOTHING IN HERE.<br>YET.</p><a href="#shop" id="continue-shopping">FIND YOUR FORM ↗</a></div><div class="cart-foot" id="cart-foot" hidden><div class="cart-total"><span>SUBTOTAL</span><strong id="cart-subtotal">₹0</strong></div><p>Shipping and final availability will be confirmed by the store owner.</p><button class="checkout-button" id="checkout-button">ORDER ENQUIRY ↗</button><small>Demo checkout: no payment is taken and no stock is reserved.</small></div></aside>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-</body></html>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement">
+        <span>✳ INDEPENDENT STREETWEAR</span>
+        <span>BUILT TO BE YOURS — NOT EVERYONE'S</span>
+        <span>EST. 2026</span>
+    </div>
+
+    <header class="site-header">
+        <a class="wordmark" href="#" aria-label="STREETFORM home">STREET<span>/</span>FORM<span class="wordmark-dot">.</span></a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="#shop">SHOP THE DROP</a>
+            <a href="#manifesto">THE IDEA</a>
+            <a href="#details">THE DETAILS</a>
+        </nav>
+
+        <button class="cart-trigger" id="cart-open" aria-label="Open shopping bag">
+            BAG <span id="cart-count">00</span> ↗
+        </button>
+        <button class="menu-trigger" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            MENU <span>+</span>
+        </button>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="#shop">SHOP THE DROP ↗</a>
+        <a href="#manifesto">THE IDEA ↗</a>
+        <a href="#details">THE DETAILS ↗</a>
+    </nav>
+
+    <main id="main">
+        <section class="hero">
+            <img
+                class="hero-photo"
+                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=90"
+                alt="Streetwear editorial photograph featuring a contemporary fashion look"
+                fetchpriority="high"
+            >
+            <div class="hero-shade"></div>
+
+            <div class="hero-topline">
+                <span>NOT A UNIFORM.</span>
+                <span>01 / THE EVERYDAY DROP</span>
+            </div>
+
+            <div class="hero-title-wrap">
+                <p class="hero-kicker">FOR THE ONES WHO<br>DON'T NEED A LABEL.</p>
+                <h1>MAKE<br><span>YOUR</span><br><em>FORM.</em></h1>
+                <p class="hero-side-note">✳&nbsp; NOT MADE<br>TO BLEND IN.</p>
+            </div>
+
+            <div class="hero-bottom">
+                <p>Clothes are the canvas.<br>You are the statement.</p>
+                <a class="hero-shop-link" href="#shop">EXPLORE THE DROP <span>↘</span></a>
+                <p class="hero-index">SF—001<br>DROP 01 / 26</p>
+            </div>
+
+            <div class="hero-ticker" aria-hidden="true">
+                <div>NO COPY. NO CROWD. JUST CHARACTER. &nbsp; ✳ &nbsp; NO COPY. NO CROWD. JUST CHARACTER. &nbsp; ✳ &nbsp;</div>
+            </div>
+        </section>
+
+        <section class="shop-section section-pad" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">01 — THE FIRST DROP</p>
+                    <h2>THE<br><span>LINEUP.</span></h2>
+                </div>
+                <p class="section-note">A small set of everyday pieces.<br>Room for your own interpretation.</p>
+            </div>
+
+            <div class="shop-toolbar">
+                <span id="product-total">04 PIECES / DROP 01</span>
+                <div class="shop-controls">
+                    <label class="search-box">
+                        <span class="sr-only">Search products</span>
+                        <input id="product-search" type="search" placeholder="FIND YOUR FORM..." autocomplete="off">
+                        <span aria-hidden="true">⌕</span>
+                    </label>
+                    <label class="sr-only" for="sort-products">Sort products</label>
+                    <select id="sort-products">
+                        <option value="featured">FEATURED</option>
+                        <option value="low">PRICE: LOW TO HIGH</option>
+                        <option value="high">PRICE: HIGH TO LOW</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <p class="catalogue-note">PRODUCT NAMES, PRICES AND DESIGNS ARE DEMONSTRATION CONTENT. FINAL INVENTORY TO BE CONFIRMED.</p>
+        </section>
+
+        <section class="manifesto" id="manifesto">
+            <div class="manifesto-side">
+                <span>02 — THE IDEA</span>
+                <span>NO ONE-SIZE-FITS-ALL ATTITUDE.</span>
+            </div>
+
+            <div class="manifesto-content">
+                <p class="eyebrow">A NOTE FROM STREETFORM</p>
+                <h2>YOU WERE<br>NEVER MADE<br>TO <span>BLEND IN.</span></h2>
+                <div class="manifesto-foot">
+                    <span class="asterisk">✳</span>
+                    <p>We make the base layer.<br>You bring the personality.<br>That's the whole point.</p>
+                </div>
+            </div>
+
+            <div class="manifesto-vertical">WEAR YOUR IDENTITY / WEAR YOUR IDENTITY /</div>
+        </section>
+
+        <section class="details-section section-pad" id="details">
+            <div class="section-heading compact">
+                <div>
+                    <p class="eyebrow">03 — NO SMALL PRINT ENERGY</p>
+                    <h2>THE<br><span>DETAILS.</span></h2>
+                </div>
+                <p class="section-note">Good design is more than a loud front page. Here's what matters before you buy.</p>
+            </div>
+
+            <div class="details-grid">
+                <article>
+                    <span class="detail-number">01</span>
+                    <h3>THE FIT</h3>
+                    <p>Check each product's fit and size information before ordering. Final size charts will be added once the actual stock is confirmed.</p>
+                </article>
+                <article>
+                    <span class="detail-number">02</span>
+                    <h3>THE FABRIC</h3>
+                    <p>No made-up fabric claims. Material, GSM and care instructions will be listed here only after the owner verifies them.</p>
+                </article>
+                <article>
+                    <span class="detail-number">03</span>
+                    <h3>THE DELIVERY</h3>
+                    <p>Shipping fees, delivery estimates and return terms need to be confirmed before this store accepts real orders.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="closing-band">
+            <p>YOUR STYLE.<br>YOUR RULES.</p>
+            <span>STREET/FORM — DROP 001</span>
+            <span class="closing-mark">SF.</span>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-wordmark" href="#">STREET<span>/</span>FORM<span>.</span></a>
+
+        <div class="footer-links">
+            <a href="#shop">SHOP</a>
+            <a href="#manifesto">OUR IDEA</a>
+            <a href="mailto:hello@streetform.example">CONTACT</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 STREETFORM. ALL RIGHTS RESERVED.</span>
+            <span>MADE FOR YOUR OWN FORM.</span>
+            <a href="#main">BACK TO TOP ↑</a>
+        </div>
+
+        <p class="demo-disclaimer">DEMO STORE — Replace placeholder contact, inventory, shipping and policy details before launch.</p>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay" hidden></div>
+
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+        <div class="cart-head">
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>THE BAG<span>.</span></h2>
+            </div>
+            <button id="cart-close" class="icon-button" aria-label="Close shopping bag">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-empty" id="cart-empty">
+            <span>✳</span>
+            <p>NOTHING IN HERE.<br>YET.</p>
+            <a href="#shop" id="continue-shopping">FIND YOUR FORM ↗</a>
+        </div>
+
+        <div class="cart-foot" id="cart-foot" hidden>
+            <div class="cart-total">
+                <span>SUBTOTAL</span>
+                <strong id="cart-subtotal">₹0</strong>
+            </div>
+            <p>Shipping and final availability will be confirmed by the store owner.</p>
+            <button class="checkout-button" id="checkout-button">ORDER ENQUIRY ↗</button>
+            <small>Demo checkout: no payment is taken and no stock is reserved.</small>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
