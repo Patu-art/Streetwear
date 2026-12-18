@@ -106,7 +106,7 @@ function renderCart() {
     select("#cart-items").innerHTML = cart.map((item) => {
         const product = products.find((entry) => entry.id === item.id);
         if (!product) return "";
-        return '<div class="cart-row"><div class="cart-thumb"><span class="mini-shirt" aria-hidden="true"></span></div>' +
+        return '<div class="cart-row"><div class="cart-thumb"><img src="' + product.image + '" alt=""></div>' +
             '<div><h3>' + product.name + '</h3><p>' + formatMoney(product.price) + ' EACH</p>' +
             '<div class="quantity"><button data-qty="' + product.id + '" data-change="-1" aria-label="Decrease quantity">−</button>' +
             '<span>' + item.qty + '</span><button data-qty="' + product.id + '" data-change="1" aria-label="Increase quantity">＋</button></div></div>' +
